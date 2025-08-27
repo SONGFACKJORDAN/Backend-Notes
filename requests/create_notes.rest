@@ -1,0 +1,7 @@
+POST https://backend-persons-1.onrender.com/api/notes
+content-type: application/json
+
+ {
+ "content": "sample",
+ "important": "true"
+ }
